@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторная работа 9 — Асинхронный JavaScript</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #f4ecdc; color: #4a3222; padding: 40px 16px; line-height: 1.5; }
+    .wrap { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px; }
+    h1 { text-align: center; color: #4a3222; }
+    .hint { text-align: center; color: #6b6258; }
+    .card { background: #fff; border-radius: 14px; padding: 24px; box-shadow: 0 8px 24px rgba(74, 50, 34, .12); }
+    .card h2 { margin-bottom: 14px; font-size: 1.2rem; color: #355a2b; }
+    pre { white-space: pre-wrap; font-family: Consolas, monospace; font-size: .9rem; background: #faf6ee; padding: 12px; border-radius: 8px; min-height: 40px; }
+    ul { padding-left: 20px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 8px 10px; border-bottom: 1px solid #e6dcc6; text-align: left; }
+    th { background: #4f7942; color: #fff; }
+    form { display: flex; flex-direction: column; gap: 12px; }
+    input, textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font: inherit; }
+    input:focus, textarea:focus { outline: 2px solid #4f7942; border-color: transparent; }
+    button { padding: 12px; border: 0; border-radius: 8px; background: #4f7942; color: #fff; font: inherit; font-weight: 600; cursor: pointer; transition: background-color .3s; }
+    button:hover { background: #355a2b; }
+    button:disabled { opacity: .6; cursor: default; }
+    #formStatus { text-align: center; font-weight: 600; min-height: 24px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Асинхронный JavaScript</h1>
+    <p class="hint">Результаты также выводятся в консоль браузера (F12 → Консоль)</p>
+
+    <section class="card">
+      <h2>1. Три асинхронные задачи (по очереди, через await)</h2>
+      <pre id="log"></pre>
+    </section>
+
+    <section class="card">
+      <h2>2. Заголовки постов (JSONPlaceholder)</h2>
+      <ul id="posts"></ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Текущий курс валют</h2>
+      <div id="rates">Загрузка...</div>
+    </section>
+
+    <section class="card">
+      <h2>Форма обратной связи</h2>
+      <form id="feedbackForm">
+        <input type="text" name="fi-sender-fullName" placeholder="Ваше имя" required>
+<input type="email" name="fi-sender-email" placeholder="Email" required>
+<textarea name="fi-text-message" rows="4" placeholder="Ваш отзыв о странице" required></textarea>
+        <button type="submit" id="sendBtn">Отправить отзыв</button>
+        <p id="formStatus"></p>
+      </form>
+      <iframe name="getformFrame" id="getformFrame" hidden></iframe>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

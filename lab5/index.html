@@ -1,0 +1,70 @@
+<!DOCTYPE html> 
+  <html lang="en">
+ <head> <meta charset="UTF-8"> 
+ <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+ <title>Advanced Positioning Task</title> 
+ <style> 
+ body { 
+    margin: 0; 
+    padding: 20px; 
+    min-height: 900px; 
+    font-family: "Times New Roman", serif; position: static; } 
+    /* ---------- Static ---------- */ 
+    .box-static { position: static; width: 80px; height: 80px; margin-bottom: 5px; background-color: lightblue; } /* ---------- Relative ---------- */ .box-relative-1 { position: relative; left: 15px; top: 20px; width: 100px; height: 100px; background-color: lightgreen;  } 
+  .box-relative-2 {     position: relative;     left: 20px;     top: -30px;     width: 120px;     height: 120px; 
+    background-color: pink; 
+  } 
+  
+  /* ---------- Container + absolute ---------- */ 
+  .container {     position: relative;     width: 300px;     height: 300px;     margin-top: 40px;     background-color: lightgray; 
+  } 
+  .box-absolute-1, 
+  .box-absolute-2, 
+  .box-absolute-3 { position: absolute; } 
+  
+  .box-absolute-1 {     top: 30px; left: 30px;     width: 100px; height: 100px;     background-color: coral;     z-index: 3; 
+  } 
+  .box-absolute-2 {     top: 70px; left: 50px;     width: 120px; height: 120px;     background-color: skyblue;     z-index: 2; 
+  } 
+  .box-absolute-3 {     top: 120px; left: 80px;     width: 140px; height: 140px;     background-color: purple;     z-index: 1; 
+  } 
+  
+  /* ---------- z-index (вне контейнера) ---------- */ 
+  .box-zindex-1,   .box-zindex-2 {     position: absolute;     width: 150px;     height: 150px; 
+  } 
+  .box-zindex-1 {     top: 50px; left: 156px;     background-color: lightcoral; 
+z-index: 5; 
+  } 
+  .box-zindex-2 {     top: 101px; left: 186px;     background-color: lightseagreen;     z-index: 4; 
+  } 
+  
+  /* ---------- Fixed ---------- */ 
+  .box-fixed-1,   .box-fixed-2 {     position: fixed;     width: 80px;     height: 80px; 
+  } 
+  .box-fixed-1 {     top: 10px;     right: 10px;     background-color: yellow; 
+  } 
+  .box-fixed-2 {     bottom: 10px;     left: 10px;     width: 100px;     height: 100px;     background-color: orange; 
+  } 
+ </style> 
+</head> 
+<body> 
+ <!-- Static positioned boxes --> 
+ <div class="box-static">Static</div> 
+ <div class="box-static">Static</div> 
+ <!-- Relative positioned boxes --> 
+ <div class="box-relative-1">Relative 1</div> 
+ <div class="box-relative-2">Relative 2</div> 
+ <!-- Container with absolute positioned boxes inside --> 
+ <div class="container"> 
+ <div class="box-absolute-1">Absolute 1</div> 
+ <div class="box-absolute-2">Absolute 2</div> 
+ <div class="box-absolute-3">Absolute 3</div> 
+ </div> 
+ <!-- Overlapping boxes with z-index outside container --> 
+ <div class="box-zindex-1">Z-Index 5</div> 
+ <div class="box-zindex-2">Z-Index 4</div> 
+ <!-- Fixed positioned boxes --> 
+ <div class="box-fixed-1">Fixed Top-Right</div> 
+ <div class="box-fixed-2">Fixed Bottom-Left</div> 
+</body> 
+</html> 

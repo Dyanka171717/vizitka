@@ -1,36 +1,239 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Диана Уколова — QA-тестировщик</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Сайт-визитка Дианы Уколовой — начинающего веб-разработчика">
+  <title>Диана Уколова — сайт-визитка</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <section class="hero">
+ 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+  <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09zM12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2zM9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></symbol>
+  <symbol id="i-branch" viewBox="0 0 24 24"><line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M12 2C19 8 19 16 12 22 5 16 5 8 12 2Z"/><path d="M12 5v15" fill="none" stroke="rgba(0,0,0,.28)" stroke-width="1"/></symbol>
+</svg>
+ 
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="progress" id="progress"></div>
+ 
+<header class="nav" id="nav" data-dark>
+  <a href="#home" class="nav__logo">ДС<span>.</span></a>
+  <nav aria-label="Главное меню">
+    <ul class="nav__list" id="navList">
+      <li><a href="#home">Главная</a></li>
+      <li><a href="#achievements">Достижения</a></li>
+      <li><a href="#tech">Технологии</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+  </nav>
+  <button class="nav__burger" id="burger" aria-label="Меню" aria-expanded="false"><i></i><i></i><i></i></button>
+</header>
+ 
 
-        <div class="hero-text">
-            
-            <h1>Привет! Я <span class="accent">Уколова Диана</span> — QA-тестировщик</h1>
+<section class="hero" id="home" data-dark>
+  <div class="blob blob--1"></div>
+  <div class="blob blob--2"></div>
+  <div class="fx" data-leaves="12" data-flies="10"></div>
+  <div class="hero__inner container">
+    <div class="hero__text">
+      <span class="chip"><i class="pulse"></i> Открыта к новым проектам</span>
+      <h1 class="hero__name" aria-label="Диана Уколова"><span class="w">Диана</span> <span class="w grad">Уколова</span></h1>
+      <p class="hero__role">Я — <span id="typed">веб-разработчик</span><b class="caret">|</b></p>
+      <p class="hero__desc">Студентка, которая превращает идеи в аккуратные и живые сайты. Люблю чистый код, тёплые цвета и продуманные детали.</p>
+      <div class="hero__btns">
+        <a href="#achievements" class="btn btn--light magnetic">Мои достижения <span class="arr">→</span></a>
+        <a href="#contacts" class="btn btn--ghost magnetic">Связаться</a>
+      </div>
+    </div>
+    <div class="hero__photo">
+      <div class="ring"></div>
+      <div class="ring ring--2"></div>
+      <div class="photo__frame">
+        <img class="avatar" src="photodyanka2.jpg" alt="Диана Уколова"> 
+        <div class="avatar">ДС</div>
+      </div>
+      <span class="float float--1">HTML</span>
+      <span class="float float--2">CSS Grid</span>
+      <span class="float float--3">Flexbox</span>
+    </div>
+  </div>
+  <a href="#achievements" class="scroll" aria-label="Прокрутить вниз"><span></span></a>
+  <div class="marquee" aria-hidden="true">
+  <svg class="forest" viewBox="0 0 1600 160" preserveAspectRatio="xMidYMax slice"><g class="trees trees--back"></g><g class="trees trees--front"></g></svg>
+  <div class="marquee__mask"><div class="marquee__track">
+    <span>HTML</span><span>CSS</span><span>Flexbox</span><span>Grid</span><span>JavaScript</span><span>Git</span><span>Figma</span>
+    <span>HTML</span><span>CSS</span><span>Flexbox</span><span>Grid</span><span>JavaScript</span><span>Git</span><span>Figma</span>
+  </div></div></div>
+</section>
+ 
 
-            
-            <h2>Нахожу ошибки в сайтах и приложениях до того, как их заметят пользователи</h2>
+<section class="achievements" id="achievements">
+  <div class="container">
+    <header class="head reveal">
+      <span class="eyebrow">Раздел 2</span>
+      <h2 class="title">Мои достижения</h2>
+      <div class="line"></div>
+      <p class="subtitle">Небольшие шаги, которые привели к большим результатам</p>
+    </header>
+ 
+    <div class="cards">
+      <article class="ach-card reveal">
+        <div class="ach-card__img"><span class="ach-card__num">01</span><div class="ach-card__icon"><svg class="icon"><use href="#i-trophy"/></svg></div></div>
+        <div class="ach-card__body"><span class="tag">2025</span>
+          <h3>Победа в хакатоне</h3>
+          <p>1 место в университетском хакатоне: за 24 часа командой создали рабочее веб-приложение.</p>
+          <a href="#" class="btn btn--green">Подробнее <span class="arr">→</span></a></div>
+      </article>
+      <article class="ach-card reveal">
+        <div class="ach-card__img"><span class="ach-card__num">02</span><div class="ach-card__icon"><svg class="icon"><use href="#i-code"/></svg></div></div>
+        <div class="ach-card__body"><span class="tag">2025</span>
+          <h3>Освоила HTML и CSS</h3>
+          <p>Прошла курс по вёрстке: Flexbox, позиционирование, адаптивный дизайн и медиазапросы.</p>
+          <a href="#" class="btn btn--green">Подробнее <span class="arr">→</span></a></div>
+      </article>
+      <article class="ach-card reveal">
+        <div class="ach-card__img"><span class="ach-card__num">03</span><div class="ach-card__icon"><svg class="icon"><use href="#i-globe"/></svg></div></div>
+        <div class="ach-card__body"><span class="tag">2024</span>
+          <h3>Английский уровня B1</h3>
+          <p>Подтвердила уровень сертификатом, свободно читаю техническую документацию.</p>
+          <a href="#" class="btn btn--green">Подробнее <span class="arr">→</span></a></div>
+      </article>
+      <article class="ach-card reveal">
+        <div class="ach-card__img"><span class="ach-card__num">04</span><div class="ach-card__icon"><svg class="icon"><use href="#i-rocket"/></svg></div></div>
+        <div class="ach-card__body"><span class="tag">2026</span>
+          <h3>Первый проект на GitHub</h3>
+          <p>Опубликовала сайт-визитку на GitHub Pages и получила первые отзывы от одногруппников.</p>
+          <a href="#" class="btn btn--green">Подробнее <span class="arr">→</span></a></div>
+      </article>
+    </div>
+ 
+    <div class="stats reveal">
+      <div class="stat"><strong data-count="12">0</strong><span>проектов</span></div>
+      <div class="stat"><strong data-count="5">0</strong><span>сертификатов</span></div>
+      <div class="stat"><strong data-count="3">0</strong><span>награды</span></div>
+      <div class="stat"><strong data-count="100" data-suffix="%">0</strong><span>энтузиазма</span></div>
+    </div>
+  </div>
+</section>
+ 
 
-            
-            <p class="lead">
-                Студентка Академии управления при Президенте Республики Беларусь.
-                Пишу тест-кейсы, проверяю сайты и оформляю понятные отчёты об ошибках.
-            </p>
-
-            
-            <a href="mailto:ukolovadiana@outlook.com" class="btn">Связаться со мной</a>
+<section class="tech" id="tech" data-dark>
+  <div class="fx" data-leaves="7" data-flies="18"></div>
+  <div class="container">
+    <header class="head reveal">
+      <span class="eyebrow eyebrow--light">Раздел 3</span>
+      <h2 class="title title--light">Технологии, которыми я владею</h2>
+      <div class="line"></div>
+      <p class="subtitle subtitle--light">Инструменты, с которыми я создаю современные сайты</p>
+    </header>
+    
+    <div class="tech__search">
+  <input type="search" id="techSearch" placeholder="Найти технологию...">
+  <p id="techEmpty">Ничего не найдено</p>
+</div>
+ 
+    <div class="tech__grid">
+ 
+      <article class="tech-card tilt reveal">
+        <div class="tech-card__icon"><svg class="icon"><use href="#i-code"/></svg></div>
+        <div class="tech-card__text">
+          <h3>HTML5</h3>
+          <p>Семантическая вёрстка, формы и основы доступности: каждая страница строится на чистой структуре.</p>
         </div>
-
-        
-        <div class="hero-image">
-            <img src="hero.svg" alt="Лесной пейзаж с ноутбуком и зелёной галочкой на нём">
+        <div class="tags"><span>Семантика</span><span>Формы</span><span>SEO</span></div>
+        <div class="level"><div class="level__top"><span>Уровень</span><b>90%</b></div><div class="bar"><i data-w="90"></i></div></div>
+      </article>
+ 
+      <article class="tech-card tilt reveal">
+        <div class="tech-card__icon"><svg class="icon"><use href="#i-grid"/></svg></div>
+        <div class="tech-card__text">
+          <h3>CSS3: Flexbox и Grid</h3>
+          <p>Сетки на Grid, гибкие ряды на Flexbox, переменные, плавные переходы и анимации.</p>
         </div>
+        <div class="tags"><span>Grid</span><span>Flexbox</span><span>Animations</span></div>
+        <div class="level"><div class="level__top"><span>Уровень</span><b>85%</b></div><div class="bar"><i data-w="85"></i></div></div>
+      </article>
+ 
+      <article class="tech-card tilt reveal">
+        <div class="tech-card__icon"><svg class="icon"><use href="#i-terminal"/></svg></div>
+        <div class="tech-card__text">
+          <h3>JavaScript</h3>
+          <p>Работа с DOM и событиями, интерактивные интерфейсы и анимации при прокрутке страницы.</p>
+        </div>
+        <div class="tags"><span>DOM</span><span>События</span><span>ES6</span></div>
+        <div class="level"><div class="level__top"><span>Уровень</span><b>60%</b></div><div class="bar"><i data-w="60"></i></div></div>
+      </article>
+ 
+      <article class="tech-card tilt reveal">
+        <div class="tech-card__icon"><svg class="icon"><use href="#i-branch"/></svg></div>
+        <div class="tech-card__text">
+          <h3>Git и GitHub</h3>
+          <p>Коммиты, ветки, репозитории и публикация готовых сайтов через GitHub Pages.</p>
+        </div>
+        <div class="tags"><span>Commit</span><span>Branch</span><span>Pages</span></div>
+        <div class="level"><div class="level__top"><span>Уровень</span><b>75%</b></div><div class="bar"><i data-w="75"></i></div></div>
+      </article>
+ 
+      <article class="tech-card tilt reveal">
+        <div class="tech-card__icon"><svg class="icon"><use href="#i-pen"/></svg></div>
+        <div class="tech-card__text">
+          <h3>Figma</h3>
+          <p>Макеты интерфейсов, цветовые палитры, сетки и интерактивные прототипы.</p>
+        </div>
+        <div class="tags"><span>Макеты</span><span>Палитры</span><span>Прототипы</span></div>
+        <div class="level"><div class="level__top"><span>Уровень</span><b>65%</b></div><div class="bar"><i data-w="65"></i></div></div>
+      </article>
+ 
+      <article class="tech-card tilt reveal">
+        <div class="tech-card__icon"><svg class="icon"><use href="#i-phone"/></svg></div>
+        <div class="tech-card__text">
+          <h3>Адаптивная вёрстка</h3>
+          <p>Mobile-first подход, медиазапросы и плавная типографика, чтобы сайт выглядел отлично везде.</p>
+        </div>
+        <div class="tags"><span>Mobile-first</span><span>@media</span><span>clamp()</span></div>
+        <div class="level"><div class="level__top"><span>Уровень</span><b>80%</b></div><div class="bar"><i data-w="80"></i></div></div>
+      </article>
+ 
+    </div>
+  </div>
+</section>
+ 
 
-    </section>
+<section class="contacts" id="contacts">
+  <div class="container">
+    <header class="head reveal">
+      <span class="eyebrow">Раздел 4</span>
+      <h2 class="title">Давайте общаться</h2>
+      <div class="line"></div>
+      <p class="subtitle">Открыта к новым проектам и интересным идеям</p>
+    </header>
+    <div class="contacts__cards">
+      <a class="contact reveal" href="mailto:ukolovadiana@outlook.com"><span>✉️</span><b>Email</b><small>ukolovadiana@outlook.com</small></a>
+      <a class="contact reveal" href="https://t.me/" target="_blank" rel="noopener"><span>💬</span><b>Telegram</b><small>@wdirrezz</small></a>
+      <a class="contact reveal" href="https://github.com/" target="_blank" rel="noopener"><span>🐙</span><b>GitHub</b><small>github.com/dyanka171717</small></a>
+      <a class="contact reveal" href="tel:+375445053158"><span>📞</span><b>Телефон</b><small>+375 44 505 31 58</small></a>
+    </div>
+  </div>
+</section>
+ 
+<footer class="footer" data-dark>© 2026 Диана Уколова · Сделано с ♥, Flexbox и Grid</footer>
+<button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script> 
+<script src="script.js"></script>
+<script src="jquery-extras.js"></script>
 </body>
 </html>
+ 

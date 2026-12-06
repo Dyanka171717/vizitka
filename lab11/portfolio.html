@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мои лабораторные работы</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #f4ecdc; padding-top: 56px; }
+    .navbar { background: #241810; }
+    .navbar-brand { color: #c9a66b !important; font-weight: 700; }
+    .hero { background: linear-gradient(135deg, #241810, #4a3222 55%, #355a2b); color: #f4ecdc; }
+    .slide { min-height: 380px; padding: 48px 64px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: #fff; }
+    .s1 { background: linear-gradient(135deg, #4f7942, #4a3222); }
+    .s2 { background: linear-gradient(135deg, #7a5339, #355a2b); }
+    .section-title { color: #4a3222; }
+  </style>
+</head>
+<body>
+
+  <!-- Адаптивное навигационное меню -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#top">Мои работы</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#works">Работы</a></li>
+          <li class="nav-item"><a class="nav-link" href="#controls">Элементы управления</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Сайты</a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="../index.html">Сайт-визитка</a></li>
+              <li><a class="dropdown-item" href="../lab7/index.html">Простые скрипты</a></li>
+              <li><a class="dropdown-item" href="../lab8/index.html">To-Do List</a></li>
+              <li><a class="dropdown-item" href="../lab8dop/index.html">To-Do List (меню)</a></li>
+              <li><a class="dropdown-item" href="../lab9/index.html">Асинхронный JS</a></li>
+              <li><a class="dropdown-item" href="../lab10/index.html">jQuery</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero py-5 text-center" id="top">
+    <div class="container py-4">
+      <h1 class="display-5">Мои лабораторные работы</h1>
+      <p class="lead mb-0">Веб-разработка: от вёрстки до JavaScript</p>
+    </div>
+  </header>
+
+  <!-- Карусель с выполненными работами -->
+  <section class="container my-5" id="works">
+    <h2 class="section-title text-center mb-4">Выполненные работы</h2>
+    <div id="worksCarousel" class="carousel slide shadow rounded overflow-hidden" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#worksCarousel" data-bs-slide-to="0" class="active" aria-label="1"></button>
+        <button type="button" data-bs-target="#worksCarousel" data-bs-slide-to="1" aria-label="2"></button>
+        <button type="button" data-bs-target="#worksCarousel" data-bs-slide-to="2" aria-label="3"></button>
+        <button type="button" data-bs-target="#worksCarousel" data-bs-slide-to="3" aria-label="4"></button>
+        <button type="button" data-bs-target="#worksCarousel" data-bs-slide-to="4" aria-label="5"></button>
+        <button type="button" data-bs-target="#worksCarousel" data-bs-slide-to="5" aria-label="6"></button>
+        <button type="button" data-bs-target="#worksCarousel" data-bs-slide-to="6" aria-label="7"></button>
+        <button type="button" data-bs-target="#worksCarousel" data-bs-slide-to="7" aria-label="8"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="slide s1">
+            <h3>Сайт-визитка</h3>
+            <p>Адаптивная визитка на Flexbox и Grid с анимациями и секциями достижений и технологий.</p>
+            <a href="../index.html" class="btn btn-light">Открыть сайт</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="slide s2">
+            <h3>Лаб. 5 — Позиционирование и Flexbox</h3>
+            <p>Блоки с position: static, relative, absolute, fixed и z-index.</p>
+            <a href="../lab5/index.html" class="btn btn-light">Открыть сайт</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="slide s1">
+            <h3>Лаб. 6 — CSS Grid</h3>
+            <p>Сложная сетка на grid-template-areas и секция технологий.</p>
+            <a href="../lab6/index.html" class="btn btn-light">Открыть сайт</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="slide s2">
+            <h3>Лаб. 7 — Простые скрипты</h3>
+            <p>Функции JavaScript для чисел, строк, булевых значений, объектов и массивов, методы forEach и map.</p>
+            <a href="../lab7/index.html" class="btn btn-light">Открыть сайт</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="slide s1">
+            <h3>Лаб. 8 — DOM</h3>
+            <p>Список задач с фильтром и сохранением в localStorage.</p>
+            <a href="../lab8/index.html" class="btn btn-light">Открыть сайт</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="slide s2">
+            <h3>Лаб. 9 — Асинхронный JavaScript</h3>
+            <p>async/await, fetch, курс валют и форма обратной связи.</p>
+            <a href="../lab9/index.html" class="btn btn-light">Открыть сайт</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="slide s1">
+            <h3>Лаб. 10 — jQuery</h3>
+            <p>Селекторы, события и работа с формой с помощью jQuery.</p>
+            <a href="../lab10/index.html" class="btn btn-light">Открыть сайт</a>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="slide s2">
+            <h3>Лаб. 11 — Bootstrap</h3>
+            <p>Адаптивная сетка с брейкпоинтами, вложенными колонками и order-*.</p>
+            <a href="index.html" class="btn btn-light">Открыть сайт</a>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#worksCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Назад</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#worksCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Вперёд</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Элементы управления Bootstrap -->
+  <section class="container mb-5" id="controls">
+    <h2 class="section-title text-center mb-4">Элементы управления Bootstrap</h2>
+    <div class="row g-4">
+
+      <div class="col-12 col-lg-6">
+        <div class="card h-100 shadow-sm"><div class="card-body">
+          <h5 class="card-title">Кнопки</h5>
+          <div class="d-flex flex-wrap gap-2 mb-3">
+            <button class="btn btn-success">Success</button>
+            <button class="btn btn-outline-success">Outline</button>
+            <button class="btn btn-warning">Warning</button>
+            <button class="btn btn-danger btn-sm">Small</button>
+          </div>
+          <div class="btn-group mb-3" role="group">
+            <button class="btn btn-outline-secondary">Слева</button>
+            <button class="btn btn-outline-secondary">Центр</button>
+            <button class="btn btn-outline-secondary">Справа</button>
+          </div>
+          <div class="progress" role="progressbar" aria-label="Прогресс">
+            <div class="progress-bar bg-success" style="width: 75%">75%</div>
+          </div>
+        </div></div>
+      </div>
+
+      <div class="col-12 col-lg-6">
+        <div class="card h-100 shadow-sm"><div class="card-body">
+          <h5 class="card-title">Элементы формы</h5>
+          <input type="text" class="form-control mb-2" placeholder="Ваше имя">
+          <select class="form-select mb-2">
+            <option selected>Выберите работу</option>
+            <option>Лаб. 8 — DOM</option>
+            <option>Лаб. 9 — Async</option>
+            <option>Лаб. 11 — Bootstrap</option>
+          </select>
+          <div class="form-check mb-2">
+            <input class="form-check-input" type="checkbox" id="chk">
+            <label class="form-check-label" for="chk">Согласен получать новости</label>
+          </div>
+          <div class="form-check form-switch mb-2">
+            <input class="form-check-input" type="checkbox" role="switch" id="sw">
+            <label class="form-check-label" for="sw">Тёмная тема</label>
+          </div>
+          <input type="range" class="form-range">
+        </div></div>
+      </div>
+
+      <div class="col-12 col-lg-6">
+        <div class="card h-100 shadow-sm"><div class="card-body">
+          <h5 class="card-title">Модальное окно</h5>
+          <p>Нажмите кнопку, чтобы открыть окно.</p>
+          <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#demoModal">Открыть модальное окно</button>
+        </div></div>
+      </div>
+
+      <div class="col-12 col-lg-6">
+        <div class="card h-100 shadow-sm"><div class="card-body">
+          <h5 class="card-title">Аккордеон</h5>
+          <div class="accordion" id="acc">
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#a1">Что такое Bootstrap?</button></h2>
+              <div id="a1" class="accordion-collapse collapse show" data-bs-parent="#acc"><div class="accordion-body">Фреймворк для адаптивной вёрстки с готовой сеткой и компонентами.</div></div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a2">Зачем нужна сетка?</button></h2>
+              <div id="a2" class="accordion-collapse collapse" data-bs-parent="#acc"><div class="accordion-body">Она делит страницу на 12 колонок и перестраивается под размер экрана.</div></div>
+            </div>
+          </div>
+        </div></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Модальное окно -->
+  <div class="modal fade" id="demoModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Привет!</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+        </div>
+        <div class="modal-body">Это модальное окно Bootstrap. Оно работает без написания JavaScript.</div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+          <button type="button" class="btn btn-success" data-bs-dismiss="modal">Понятно</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="text-center text-white py-3" style="background:#241810">© 2026 · Лабораторная работа № 11</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
